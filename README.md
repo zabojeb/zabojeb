@@ -7,7 +7,7 @@
 
 i am **backend** (most of the time) developer, **cybersecurity** enthusiast and **ML** researcher
 
-briefly about me - [official.zabojeb.ru](https://official.zabojeb.ru)
+briefly about me - [voropaew.com](https://voropaew.com)
 
 ![funny gif haha it is me](./gifs/internet.gif)
 
@@ -36,7 +36,7 @@ my skills
 
 my homepage
 
-[![My Website](./coolgifs/homeswrl_e0.gif)](https://zabojeb.ru)
+[![My Website](./coolgifs/homeswrl_e0.gif)](https://voropaew.com)
 
 my blog
 
